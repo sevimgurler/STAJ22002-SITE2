@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+$tg-body-font-family: "Plus Jakarta Sans", sans-serif;
+$tg-heading-font-family: "Urbanist", sans-serif;
+$tg-primary-color: #05f;
+$tg-secondary-color: #00194c;
+$tg-lavender: #e6eeff;
+$tg-body-font-color: #334770;
+$tg-heading-font-color: #00194c;
+$tg-paragraph-color: #334770;
+$tg-section-background: #f8faff;
+$tg-gray-three:#96a1b8;
+$tg-gray-four: #667594;
+$tg-border-color: #e1e5ee;
+$tg-white:#fff;
+$tg-body-font-size: 16px;
+$tg-heading-font-weight: 700;
+$tg-body-font-weight: 500;
+$tg-heading-line-height: 1.2;
+$tg-body-line-height: 1.62;
+
+
+.section_one{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    h2{
+        font-size: 22px;
+    }
+    .mobile_padding{
+        padding: 0;
+    }
+}
+
+.section_one .title{
+    font-weight: 800;
+    font-family: $tg-body-font-family;
+}
+
+.section_one .image{    
+    height: 300px;
+    border-radius: 15px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    position: relative;
+    overflow: hidden;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; 
+}
+
+.section_one .image_1{
+    background-image: url("/images/1.jpg");
+}
+.section_one .image_2{
+    background-image: url("/images/2.jpg");
+}
+.section_one .image_3{
+    background-image: url("/images/3.jpg");
+}
+.section_one .image_4{
+    background-image: url("/images/4.jpg");
+}
+.section_one .image_5{
+    background-image: url("/images/5.jpg");
+}
+.section_one .image_6{
+    background-image: url("/images/6.jpg");
+}
+.section_one .image_7{
+    background-image: url("/images/7.jpg");
+}
+.section_one .image_8{
+    background-image: url("/images/8.jpg");
+}
+.section_one .image_9{
+    background-image: url("/images/9.jpg");
+}
+
+.section_one .image .gradient{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.section_one .image .absolute{
+    position: absolute;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 50px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.section_one .image .icon{
+    position: absolute;
+    bottom: 70px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 40px;
+    background: hsla(0, 0%, 100%, .2);
+    border-radius: 8px;
+    color: $tg-white;
+    transition: 0.5s;
+}
+
+.section_one .image .title{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    font-size: 24px;
+    color: $tg-white;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.section_one .image:hover .absolute{
+    opacity: 1;
+    top: 120px;
+}
+
+.section_one .image:hover .gradient{
+    opacity: 0.8;
+}
+
+@media (max-width: 992px) {
+  .mobile_padding {
+    padding: 0 60px !important;
+  }
+}
+
+.section_six{
+    background: url("/images/request_bg.jpg");
+    background-size: cover;
+    background-position: 70%;
+    padding: 70px 0;
+    position: relative;
+    z-index: 0;
+    .orbit{
+        background: url("/images/request_shape.png");
+        background-size: cover;
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        top: 100px;
+        left: 200px;
+        animation: animation-move 12s linear infinite;
+        z-index: 1;
+        pointer-events: none;
+    }
+    .container{
+        position: relative;
+        z-index: 2;
+    }
+    .title{
+        font-size: 30px;
+        font-weight: 800;
+    }
+    .badge{
+        background-color: hsla(0,0%,100%,.1);
+        border-radius: 20px;
+        padding: 0 15px;
+        .icon{
+            font-size: 20px;
+            padding: 10px;
+            color: white;
+        }
+        p{
+            margin: 0;
+            color: white;
+            font-size: 14px;
+        }
+        a{
+            margin: 0;
+            color: white;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+    }
+}
+
+@keyframes animation-move {
+  0% {
+    transform: translate(0, -60px);
+  }
+  20% {
+    transform: translate(57px, -18px);
+  }
+  40% {
+    transform: translate(35px, 48px);
+  }
+  60% {
+    transform: translate(-35px, 48px);
+  }
+  80% {
+    transform: translate(-57px, -18px);
+  }
+  100% {
+    transform: translate(0, -60px);
+  }
+}
